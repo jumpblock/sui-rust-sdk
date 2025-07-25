@@ -2645,6 +2645,9 @@ pub struct SimulateTransactionRequest {
     /// This option will be ignored if `checks` is `DISABLED`.
     #[prost(bool, optional, tag = "4")]
     pub do_gas_selection: ::core::option::Option<bool>,
+
+    #[prost(message, repeated, tag = "5")]
+    pub borrowed_coins: ::prost::alloc::vec::Vec<Object>,
 }
 /// Nested message and enum types in `SimulateTransactionRequest`.
 pub mod simulate_transaction_request {
