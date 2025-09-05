@@ -2696,7 +2696,6 @@ pub struct SimulateTransactionRequest {
     /// This option will be ignored if `checks` is `DISABLED`.
     #[prost(bool, optional, tag = "4")]
     pub do_gas_selection: ::core::option::Option<bool>,
-
     #[prost(message, repeated, tag = "5")]
     pub borrowed_coins: ::prost::alloc::vec::Vec<Object>,
 }
@@ -4625,6 +4624,9 @@ pub struct Object {
     /// Current balance if this object is a `0x2::coin::Coin<T>`
     #[prost(uint64, optional, tag = "101")]
     pub balance: ::core::option::Option<u64>,
+    /// The move struct layout
+    #[prost(string, optional, tag = "14")]
+    pub layout: ::core::option::Option<::prost::alloc::string::String>,
 }
 /// Reference to an object.
 #[derive(Clone, PartialEq, ::prost::Message)]

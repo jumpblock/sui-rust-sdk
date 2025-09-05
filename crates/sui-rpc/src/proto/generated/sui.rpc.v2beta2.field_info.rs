@@ -1950,6 +1950,12 @@ mod _field_impls {
             number: 4i32,
             message_fields: None,
         };
+        pub const BORROWED_COINS_FIELD: &'static MessageField = &MessageField {
+            name: "borrowed_coins",
+            json_name: "borrowedCoins",
+            number: 5i32,
+            message_fields: Some(Object::FIELDS),
+        };
     }
     impl MessageFields for SimulateTransactionRequest {
         const FIELDS: &'static [&'static MessageField] = &[
@@ -1957,6 +1963,7 @@ mod _field_impls {
             Self::READ_MASK_FIELD,
             Self::CHECKS_FIELD,
             Self::DO_GAS_SELECTION_FIELD,
+            Self::BORROWED_COINS_FIELD,
         ];
     }
     impl SimulateTransactionResponse {
@@ -2712,6 +2719,12 @@ mod _field_impls {
             number: 101i32,
             message_fields: None,
         };
+        pub const LAYOUT_FIELD: &'static MessageField = &MessageField {
+            name: "layout",
+            json_name: "layout",
+            number: 14i32,
+            message_fields: None,
+        };
     }
     impl MessageFields for Object {
         const FIELDS: &'static [&'static MessageField] = &[
@@ -2728,6 +2741,7 @@ mod _field_impls {
             Self::STORAGE_REBATE_FIELD,
             Self::JSON_FIELD,
             Self::BALANCE_FIELD,
+            Self::LAYOUT_FIELD,
         ];
     }
     impl ObjectReference {
