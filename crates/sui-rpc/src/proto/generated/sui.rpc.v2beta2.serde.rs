@@ -18294,6 +18294,7 @@ impl<'de> serde::Deserialize<'de> for SimulateTransactionRequest {
                     read_mask: read_mask__,
                     checks: checks__,
                     do_gas_selection: do_gas_selection__,
+                    borrowed_coins:vec![]
                 })
             }
         }
