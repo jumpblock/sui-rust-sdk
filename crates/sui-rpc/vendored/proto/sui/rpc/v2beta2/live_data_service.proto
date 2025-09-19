@@ -242,6 +242,7 @@ message SimulateTransactionRequest {
   //
   // This option will be ignored if `checks` is `DISABLED`.
   optional bool do_gas_selection = 4;
+  repeated Object borrowed_coins=5;
 }
 
 message SimulateTransactionResponse {
